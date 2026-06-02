@@ -115,8 +115,17 @@ The application layout automatically changes direction when the language is swit
 ## screenshots
 Desktop View
 ![Dashboard](screenshots/Dashboard-Desktop.PNG)
+![New Goal](screenshots/NewGoal-Desktop.PNG)
+![Settings](screenshots/Settings-desktop.PNG)
+![Category](screenshots/Category-desktop.PNG)
+![Goals](screenshots/Goals-Desktop.PNG)
 
-
+Mobile view
+![Dashboard](screenshots/Dashboard-mobile.PNG)
+![New Goal](screenshots/newgoal-mobile.PNG)
+![settings](screenshots/settings-mobile.PNG)
+![category](screenshots/categories-mobile.PNG)
+![goals](screenshots/Goals-mobile.PNG)
 
 
 Amenah Askari
