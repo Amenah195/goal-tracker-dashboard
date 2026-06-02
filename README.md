@@ -114,6 +114,3 @@ The application layout automatically changes direction when the language is swit
 
 
 Amenah Askari
-
-Computer Engineering Student
-
