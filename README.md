@@ -112,5 +112,11 @@ Persian
 
 The application layout automatically changes direction when the language is switched.
 
+## screenshots
+Desktop View
+![Dashboard](screenshots/Dashboard-Desktop.PNG)
+
+
+
 
 Amenah Askari
