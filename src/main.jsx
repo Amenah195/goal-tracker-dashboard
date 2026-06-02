@@ -3,13 +3,16 @@ import ReactDOM from "react-dom/client";
 import App from "./App";
 import GoalProvider from "./context/GoalContext";
 import LanguageProvider from "./context/LanguageContext";
+import { BrowserRouter } from "react-router-dom";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <LanguageProvider>
+    <BrowserRouter>
       <GoalProvider>
-        <App />
+        <LanguageProvider>
+          <App />
+        </LanguageProvider>
       </GoalProvider>
-    </LanguageProvider>
+    </BrowserRouter>
   </React.StrictMode>
 );

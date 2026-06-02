@@ -30,6 +30,13 @@ export default function GoalProvider({ children }) {
             );
         });
 
+    const [darkMode, setDarkMode] = useState(() => {
+        return localStorage.getItem("darkMode")
+            ? JSON.parse(localStorage.getItem("darkMode"))
+            : false;
+    });
+
+
     useEffect(() => {
         localStorage.setItem("goals", JSON.stringify(goals));
     }, [goals]);
@@ -52,8 +59,15 @@ export default function GoalProvider({ children }) {
         );
     }, [lastActivity]);
 
+    useEffect(() => {
+        localStorage.setItem(
+            "darkMode",
+            JSON.stringify(darkMode)
+        );
+    }, [darkMode]);
+
     return (
-        <GoalContext.Provider value={{ goals, setGoals, xp, setXp, streak, setStreak }}>
+        <GoalContext.Provider value={{ goals, setGoals, xp, setXp, streak, setStreak, darkMode, setDarkMode }}>
             {children}
         </GoalContext.Provider>
     );

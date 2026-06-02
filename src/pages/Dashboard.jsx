@@ -3,6 +3,7 @@ import Navbar from "../components/Navbar";
 import { GoalContext } from "../context/GoalContext";
 import { LanguageContext } from "../context/LanguageContext";
 import { translations } from "../locales/translations";
+import { Link } from "react-router-dom";
 
 import {
     Container,
@@ -54,7 +55,13 @@ export default function Dashboard() {
                 <Grid container spacing={3}>
 
                     <Grid item xs={12} sm={6} md={3}>
-                        <Card>
+                        <Card
+                            sx={{
+                                height: "100%",
+                                borderRadius: 3,
+                                boxShadow: 3,
+                            }}
+                        >
                             <CardContent>
                                 <Typography variant="h6">
                                     {t.totalGoals}
@@ -67,7 +74,13 @@ export default function Dashboard() {
                     </Grid>
 
                     <Grid item xs={12} sm={6} md={3}>
-                        <Card>
+                        <Card
+                            sx={{
+                                height: "100%",
+                                borderRadius: 3,
+                                boxShadow: 3,
+                            }}
+                        >
                             <CardContent>
                                 <Typography variant="h6">
                                     {t.activeGoals}
@@ -80,7 +93,13 @@ export default function Dashboard() {
                     </Grid>
 
                     <Grid item xs={12} sm={6} md={3}>
-                        <Card>
+                        <Card
+                            sx={{
+                                height: "100%",
+                                borderRadius: 3,
+                                boxShadow: 3,
+                            }}
+                        >
                             <CardContent>
                                 <Typography variant="h6">
                                     {t.completedGoals}
@@ -93,7 +112,13 @@ export default function Dashboard() {
                     </Grid>
 
                     <Grid item xs={12} sm={6} md={3}>
-                        <Card>
+                        <Card
+                            sx={{
+                                height: "100%",
+                                borderRadius: 3,
+                                boxShadow: 3,
+                            }}
+                        >
                             <CardContent>
                                 <Typography variant="h6">
                                     XP
@@ -106,7 +131,13 @@ export default function Dashboard() {
                     </Grid>
 
                     <Grid item xs={12} sm={6} md={3}>
-                        <Card>
+                        <Card
+                            sx={{
+                                height: "100%",
+                                borderRadius: 3,
+                                boxShadow: 3,
+                            }}
+                        >
                             <CardContent>
                                 <Typography variant="h6">
                                     {t.streak}
@@ -131,9 +162,15 @@ export default function Dashboard() {
                             {t.completionRate}
                         </Typography>
 
-                        <Box sx={{ mb: 2 }}>
+                        <Box sx={{
+                            mb: 2,
+                            height: "100%",
+                            borderRadius: 3,
+                            boxShadow: 3,
+                        }}>
                             <LinearProgress
                                 variant="determinate"
+                                color="success"
                                 value={completionRate}
                             />
                         </Box>

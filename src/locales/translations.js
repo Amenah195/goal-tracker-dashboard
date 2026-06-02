@@ -21,6 +21,13 @@ export const translations = {
         total: "Total",
         active: "Active",
         completed: "Completed",
+        settings: "Settings",
+        language: "Language",
+        theme: "Theme",
+        changeLanguage: "Change application language",
+        changeTheme: "Change application appearance",
+        darkMode: "Dark Mode",
+        lightMode: "Light Mode",
     },
 
     fa: {
@@ -46,5 +53,12 @@ export const translations = {
         total: "مجموع",
         active: "فعال",
         completed: "تکمیل شده",
+        settings: "تنظیمات",
+        language: "زبان",
+        theme: "پوسته",
+        changeLanguage: "تغییر زبان برنامه",
+        changeTheme: "تغییر ظاهر برنامه",
+        darkMode: "حالت تیره",
+        lightMode: "حالت روشن",
     },
 };
